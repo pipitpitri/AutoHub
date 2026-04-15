@@ -1,3 +1,4 @@
 <?php
-echo "wsi minggu 9"
+echo "wsi minggu 9";
+echo "wsi aja";
 ?>
